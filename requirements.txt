@@ -1,0 +1,8 @@
+ipykernel
+sqlalchemy
+pymysql
+python-dotenv
+pandas
+numpy
+matplotlib
+seaborn
